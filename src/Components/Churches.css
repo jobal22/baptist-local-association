@@ -1,0 +1,96 @@
+.church-big-container {
+    margin: 30px auto 100px auto;
+}
+
+.church-big-container h1 {
+    text-align: center;
+    margin: 50px 0 50px 0;
+}
+
+.cbc-select {
+    text-align: center;
+    margin: 0 auto;
+    display: block;
+    background-color: #668477;
+    color: #fff;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 6px;
+    padding: 5px 10px;
+}
+
+.church-container {
+    margin: 20px auto 30px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    justify-content: space-around;
+    max-width: 1000px;
+}
+
+.church-card {
+    width: 80%;
+    max-width: 280px;
+    height: 380px;
+    margin: 60px auto;
+    text-align: center;
+    box-sizing: border-box;
+    box-shadow: 0 0  15px  rgba(114, 113, 113, 0.3);
+    border-radius: 10px;
+}
+
+.church-card img {
+    width: 100%;
+    height: 150px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+.cc-info {
+    background-color: #668477;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.church-card h2 {
+    padding: 0;
+    font-size: 20px;
+    padding-top: 10px;
+}
+
+.church-card a {
+    display: block;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.cc-phone {
+    color: #fff;
+    margin: 10px 0;
+}
+
+.cc-site {
+    background-color: #fff;
+    color: #668477;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px 0 20px 0;
+}
+
+.cc-site:hover {
+    background-color: #B8955A;
+    color: #fff;
+}
+
+@media screen and (min-width: 768px) {
+    .church-big-container {
+        margin: 100px 0 150px 0;
+    }
+}

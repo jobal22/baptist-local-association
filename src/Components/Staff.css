@@ -1,0 +1,41 @@
+.staff-container h1 {
+    text-align: center;
+    margin: 50px auto;
+}
+
+.staff-container img {
+    width: 100%;
+}
+
+.staff-card-container {
+    margin: 20px auto 30px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    justify-content: space-around;
+    max-width: 800px;
+}
+
+.staff-card {
+    width: 80%;
+    max-width: 280px;
+    padding: 50px;
+    margin: 60px auto;
+    text-align: center;
+    box-sizing: border-box;
+    box-shadow: 0 0  15px  rgba(114, 113, 113, 0.3);
+    border-radius: 10px;
+}
+
+.staff-card img {
+    width: 90%;
+    border-radius: 50%;;
+    object-fit: cover;
+    object-position: center;
+    overflow: hidden;
+}
+
+@media screen and (min-width: 768px) {
+    .staff-container {
+        margin-top: 100px;
+    }
+}

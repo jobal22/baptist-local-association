@@ -1,152 +1,207 @@
 .hpContainer {
-    margin: 0 auto 80px auto;
+    margin: 0 auto 0 auto;
 }
 
 .hpWelcome {
-    padding: 50px 50px 100px 50px;
-    max-width: 600px;
+    background-color: #00224b;
+    color: #fff;
     margin: 0 auto 0 auto;
-    background-image: url(../img/main-bg.jpg);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    padding: 40px 20px 60px 20px;
 }
 
-.hpWelcome-text {
-    background-color: #fafafa;
-    padding: 10px 10px;
-    border-radius: 10px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-}
 
-.hpWelcome h2 {
-    font-size: 30px;
+.hpw-text-container {
+    max-width: 600px;
+    display: block;
+    margin: 0 auto;
     text-align: center;
 }
 
-.hpWelcome img {
-    width: 100%;
-    max-width: 500px;
+.hpw-text-container h1 {
+    margin: 0;
+    font-size: 25px;
+}
+
+.hpw-text-container p {
+    margin: 40px 0 40px 0;
+    flex-wrap: wrap;
+}
+
+.hp-link {
     display: block;
+    width: 150px;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin: 0 auto;
+}
+
+.welcome, .staff {
+    color: #fff;
+    background-color: #B8955A;
+}
+
+.events {
+    background-color: #E9E5DC;
+    color: #B8955A;
+
+}
+
+.welcome:hover, .staff:hover {
+    background-color: #E9E5DC;
+    color: #B8955A;
+}
+
+.events:hover {
+    background-color: #B8955A;
+    color: #E9E5DC;
+}
+
+.hp-Association {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 40px 20px 50px 20px;
+    text-align: center;
+    text-wrap: wrap;
+
+}
+
+.hp-Association img {
+    width: 100%;
+}
+
+.hp-Association p {
+    font-weight: bold;
+}
+
+.hpGiving-container {
+    background-color: #E9E5DC;
+    color: #00224F;
+    margin: 0 auto 0 auto;
+    padding: 40px 20px 60px 20px;
+    text-align: center;
+}
+
+.hpGiving-container h2 {
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.hpGiving-container p, .hpStaff-container p, .hpEvents-container p {
+    flex-wrap: wrap;
+    max-width: 600px;
     margin: 0 auto 50px auto;
 }
 
-.hpWelcome p {
-    margin-top: 30px;
-}
-
-.hpCardContainer {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: stretch;
-    gap: 40px;
-}
-
-.hpCard {
-    display: flex;
-    flex-direction: column;
-    flex: 1 1 280px;
-    max-width: 300px;
-    height: 350px;
-    background-color: #F5F0E6;
-    border-radius: 8px;
-    border: 1px solid #e0e0e0;
+.hpGiving-container a {
+    text-decoration: none;
+    background-color: #00224F;
+    color: #E9E5DC;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 20px;
     box-sizing: border-box;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-    overflow: hidden;
 }
 
-.first-card-header {
-    background-color: #7F8C6A;
+.hpGiving-container a:hover {
+    background-color: #668477;
 }
 
-.second-card-header {
-    background-color: #C8B48A;
-}
-
-.third-card-header {
-    background-color: #1E3B2F;
-}
-
-.hpCard-header {
-    padding: 16px 24px;
+.hpStaff-container, .hpEvents-container {
+    /* background-color: #E9E5DC; */
+    margin: 0 auto 0 auto;
+    padding: 40px 20px 60px 20px;
     text-align: center;
 }
 
-.hpCard h2 {
-    color: #fafafa;
+.hpStaff-container {
+    color: #00224F;
+}
+
+.hpEvents-container {
+    background-color: #668477;
+    color: #fff;
+}
+
+/* Styling Lesson Verse */
+.lesson-main-verse-container {
+    background-size: cover;
+    background-position: center;
+    height: 460px;
+    padding: 30px 10px;
+    /* margin-top: 100px; */
+    /* margin-bottom: 100px; */
+  }
+
+
+  .lmvc-evangelism {
+    background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+    url(../img/fogtree.jpg);
+  }
+
+
+.lesson-main-verse {
+    position: relative;
+    display: inline-block; /* Keeps container tight around the image */
+    width: 100%;           /* Adjust based on your layout needs */
+    max-width: 550px;
+    align-items: center;
+    left: 50%;
+    top: 7%; /* Requires the parent container to have a set height */
+    transform: translate(-50%, -0%);
+}
+
+.lesson-main-verse-box {
+    background-color: white;
+    height: 400px;
+    width: 100%;
+    display: block; 
+    opacity: .3;
+    border-radius: 10px;
+}
+
+.lesson-main-verse-p {
+    position: absolute;
+    top: 50%;
+    left: 20%;
+    transform: translate(-10%, -50%);
     margin: 0;
-}
-
-.hpCard-body {
-    flex: 1;
-    padding: 20px;
-    align-content: center;
-}
-
-.hpCard p {
-    padding-bottom: 20px;
-}
-
-.hpCard-footer{
-    margin-top: auto;
-    padding: 15px;
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-.first-card-footer a {
-    background-color: #7F8C6A;
-}
-
-.second-card-footer a {
-    background-color: #C8B48A;
-}
-
-.third-card-footer a {
-    background-color: #1E3B2F;
-}
-
-.hpCard div a {
-    text-decoration: none;
-    padding: 10px;
-    border-radius: 5px;
-    color: #fafafa;
+    color: white;
+    font-size: 18px;
     font-weight: bold;
-    text-transform: uppercase;
+    text-align: left;
+    text-shadow: 2px 2px 4px rgba(69, 69, 69, 0.7); 
 }
 
-.first-card-footer a:hover {
-    border: 2px solid #7F8C6A;
-    background-color: #F5F0E6;
-    color: #7F8C6A;
-}
 
-.second-card-footer a:hover {
-    border: 2px solid #C8B48A;
-    background-color: #F5F0E6;
-    color: #C8B48A;
-}
-
-.third-card-footer a:hover {
-    border: 2px solid #1E3B2F;
-    background-color: #F5F0E6;
-    color: #1E3B2F;
-}
 
 @media screen and (min-width: 768px) {
-    .hpCardContainer {
-        gap: 20px;
+    .hpContainer {
+        margin-bottom: 80px;
     }
 
     .hpWelcome {
-        max-width: 100vw;
-        margin-bottom: 130px;
+        padding: 150px 20px 10px 20px;
+        background-image: 
+            linear-gradient(rgba(0, 34, 75),rgba(0, 34, 75, 0.80) ),
+            url("../img/sixteen-miles-out-bible.jpg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 300px;
+        display: flex;
+        /* padding-top: 150px; */
     }
-    
-    .hpWelcome-text {
-        width: 600px;
-        margin: 100px auto;
+
+    .lesson-main-verse {
+        top: 15%;
     }
-}
+
+    .lesson-main-verse-box {
+        height: 300px;
+    }
+} 

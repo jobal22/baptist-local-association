@@ -36,22 +36,22 @@ export default function Menu() {
         </li>
         <li>
           <NavLink
-            to="/about"
+            to="/staff"
             activeclassname="active-link"
             onClick={() => closeMenu()}
             className="navlinkA"
           >
-            About
+            Staff
           </NavLink>
         </li>
         <li>
         <NavLink
-            to="/discipleship"
+            to="/churches"
             activeclassname="active-link"
             onClick={() => closeMenu()}
             className="navlinkA"
           >
-            Disciple
+            Churches
           </NavLink>
         </li>
       </ul>{" "}

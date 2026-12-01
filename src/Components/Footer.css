@@ -1,7 +1,64 @@
-.footer {
-    border-top: 1px solid #1E3B2F;
+.footer-container {
+  background-color: #E9E5DC;
+  padding: 50px 10px 30px 10px;
+  color: #00224b;
 }
 
+.footer-container-section {
+  width: 80%;
+  margin: 10px auto;
+}
+
+.footer-container-section p {
+  text-align: center;
+}
+
+.ccp {
+  font-weight: bold;
+  font-size: 25px;
+}
+
+.footer-card {
+  margin: 0 auto 30px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  justify-content: space-around;
+  max-width: 600px;
+}
+
+.fc-container {
+  width: 200px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.fcc-container1 {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  margin: 20px auto;
+  align-items: center;
+}
+
+.fcc-container1 > a {
+  text-decoration: none;
+  color: #00224b;
+  flex: 2;
+  font-size: 18px;
+}
+
+.fcc-container2 {
+  margin: 20px auto;
+  text-align: center;
+}
+
+.rcLink {
+  text-decoration: none;
+  color: #00224b;
+  font-size: 18px;
+}
+
+/* OLD */
 .footer-links {
     display: flex;
     justify-content: center;
@@ -21,7 +78,7 @@
     text-align: center;
     text-decoration: none;
     font-size: 20px;
-    color: #1E3B2F;
+    color: #00224b;
     margin: 10px;
     line-height: 28px;
     width: 26px;
@@ -29,12 +86,18 @@
   }
 
   .FIcon:hover {
-    color: #7F8C6A;
+    color: #668477;
     text-decoration: none;
   }
 
   .footer-closing {
     font-size: 12px;
     text-align: center;
-    color: #1E3B2F;
+    color: #00224b;
+  }
+
+  @media screen and (min-width: 768px) {
+    .footer-card {
+      margin-bottom: 0;
+    }
   }
